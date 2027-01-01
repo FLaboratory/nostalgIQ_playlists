@@ -5,12 +5,13 @@ Songlisten mit Titel, Interpret, Jahr und YouTube-Link, gemacht für das Musikqu
 
 | Datei | Inhalt | Songs |
 | --- | --- | --- |
-| [welthits.csv](welthits.csv) | Songs, die es in mindestens 15 Wikipedia-Sprachen gibt, dazu Klassiker | 1155 |
-| [rock.csv](rock.csv) | Rock, Punk, Grunge und Britpop | 570 |
-| [metal.csv](metal.csv) | Metal, Nu Metal und Metalcore | 451 |
-| [hiphop-rap.csv](hiphop-rap.csv) | Hip-Hop und Rap, 1979 bis heute | 386 |
-| [deutschrap.csv](deutschrap.csv) | Deutschrap, 1980er bis heute | 253 |
-| [song-contest.csv](song-contest.csv) | Beiträge zum Eurovision Song Contest | 204 |
+| [welthits.csv](welthits.csv) | Songs, die in vielen Wikipedia-Sprachen vorkommen, dazu Klassiker | 3141 |
+| [rock.csv](rock.csv) | Rock, Punk, Grunge und Britpop | 1139 |
+| [metal.csv](metal.csv) | Metal, Nu Metal und Metalcore | 501 |
+| [hiphop-rap.csv](hiphop-rap.csv) | Hip-Hop und Rap, 1979 bis heute | 826 |
+| [deutschrap.csv](deutschrap.csv) | Deutschrap, 1980er bis heute | 255 |
+| [song-contest.csv](song-contest.csv) | Beiträge zum Eurovision Song Contest | 320 |
+| [ndw.csv](ndw.csv) | Neue Deutsche Welle | 36 |
 
 ## Format
 
@@ -44,7 +45,7 @@ Ein Abgleich mit der amtlichen Liste hat nicht stattgefunden, Hinweise gern als 
 
 Die Daten stammen aus [Wikidata](https://www.wikidata.org/), Klassiker und ein großer Teil der Rap-Listen sind von Hand ergänzt. Beim Erstellen
 wurde jedes Video abgefragt: Es war vorhanden, und Titel und Interpret passten. Live-Aufnahmen, Cover und Remixe sind
-aussortiert, soweit der Videotitel sie nennt. Je Interpret sind höchstens 12 Songs enthalten.
+aussortiert, soweit der Videotitel sie nennt. Je Interpret sind höchstens 20 Songs enthalten.
 
 Videos können seitdem verschwunden oder in einzelnen Ländern gesperrt sein, und einzelne Jahre können falsch sein.
 Korrekturen gern als Issue oder Pull Request.
