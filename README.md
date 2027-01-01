@@ -1,6 +1,6 @@
 # NostalgIQ Playlists
 
-Songlisten für das Musikquiz [NostalgIQ](https://github.com/FLaboratory/nostalgiq).
+Songlisten für das Musikquiz [NostalgIQ](https://github.com/FLaboratory/NostalgIQ).
 
 | Datei | Inhalt | Songs |
 | --- | --- | --- |
