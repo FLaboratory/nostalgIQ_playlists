@@ -27,6 +27,8 @@ macht aus einer Liste ein PDF zum Ausdrucken. Nach seiner Installation (Python a
 python card_generator.py rock.csv rock.pdf
 ```
 
+Mit diesen Listen ist das noch nicht getestet. Die Spalten passen aber, es sollte also grundsätzlich funktionieren.
+
 Die Listen sind ungefähr nach Bekanntheit sortiert. Für weniger Karten einfach die hinteren Zeilen löschen.
 ## Herkunft
 
