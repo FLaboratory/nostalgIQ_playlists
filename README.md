@@ -15,10 +15,19 @@ Songlisten mit Titel, Interpret, Jahr und YouTube-Link, gemacht für das Musikqu
 `Card#,Title,Artist,Year,URL`, UTF-8 mit Kopfzeile. Mehrere Interpreten sind mit Komma getrennt.
 
 Die Spalten sind dieselben wie in
-[andygruber/songseeker-hitster-playlists](https://github.com/andygruber/songseeker-hitster-playlists). Für diese Listen
-gibt es keine gedruckten Karten. Wer sie mit SongSeeker spielen will, braucht eigene Karten, deren QR-Code den
-YouTube-Link aus der Spalte `URL` enthält.
+[andygruber/songseeker-hitster-playlists](https://github.com/andygruber/songseeker-hitster-playlists).
 
+## Karten für SongSeeker drucken
+
+[SongSeeker](https://github.com/andygruber/songseeker) spielt den Song ab, dessen Karte man scannt. Fertige Karten gibt es
+für diese Listen nicht, aber der [SongSeeker Card Generator](https://github.com/andygruber/songseeker-card-generator)
+macht aus einer Liste ein PDF zum Ausdrucken. Nach seiner Installation (Python ab 3.11):
+
+```
+python card_generator.py rock.csv rock.pdf
+```
+
+Die Listen sind ungefähr nach Bekanntheit sortiert. Für weniger Karten einfach die hinteren Zeilen löschen.
 ## Herkunft
 
 Die Daten stammen aus [Wikidata](https://www.wikidata.org/), rund 60 Klassiker sind von Hand ergänzt. Beim Erstellen
