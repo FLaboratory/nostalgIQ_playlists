@@ -7,10 +7,10 @@ Songlisten für das Musikquiz [NostalgIQ](https://github.com/FLaboratory/Nostalg
 | [welthits.csv](welthits.csv) | International bekannte Songs | 3141 |
 | [rock.csv](rock.csv) | Rock, Punk, Grunge, Britpop | 1139 |
 | [metal.csv](metal.csv) | Metal, Nu Metal, Metalcore | 501 |
-| [hiphop-rap.csv](hiphop-rap.csv) | Hip-Hop und Rap | 826 |
-| [deutschrap.csv](deutschrap.csv) | Deutschrap | 255 |
-| [ndw.csv](ndw.csv) | Neue Deutsche Welle | 36 |
-| [apres-ski-malle.csv](apres-ski-malle.csv) | Après-Ski- und Malle-Hits | 167 |
+| [hiphop-rap.csv](hiphop-rap.csv) | Hip-Hop und Rap | 1020 |
+| [deutschrap.csv](deutschrap.csv) | Deutschrap | 338 |
+| [ndw.csv](ndw.csv) | Neue Deutsche Welle | 162 |
+| [apres-ski-malle.csv](apres-ski-malle.csv) | Après-Ski- und Malle-Hits | 266 |
 | [song-contest.csv](song-contest.csv) | Eurovision Song Contest | 320 |
 
 Spalten: `Card#,Title,Artist,Year,URL`
