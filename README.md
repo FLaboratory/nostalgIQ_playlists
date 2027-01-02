@@ -10,6 +10,7 @@ Songlisten für das Musikquiz [NostalgIQ](https://github.com/FLaboratory/Nostalg
 | [hiphop-rap.csv](hiphop-rap.csv) | Hip-Hop und Rap | 826 |
 | [deutschrap.csv](deutschrap.csv) | Deutschrap | 255 |
 | [ndw.csv](ndw.csv) | Neue Deutsche Welle | 36 |
+| [apres-ski-malle.csv](apres-ski-malle.csv) | Après-Ski- und Malle-Hits | 167 |
 | [song-contest.csv](song-contest.csv) | Eurovision Song Contest | 320 |
 
 Spalten: `Card#,Title,Artist,Year,URL`
